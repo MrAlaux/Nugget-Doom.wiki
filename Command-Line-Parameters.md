@@ -45,11 +45,11 @@ version.
 | -2 | Double up the screen to 2x its normal size. Implies -window.  |
 | -3 | Triple up the screen to 3x its normal size. Implies -window.  |
 | -fullscreen | Run in fullscreen mode.  |
-| -hires | Enables 640x400 resolution for internal video buffer.  |
 | -noblit | Disable blitting the screen.  |
 | -nodraw | Disable rendering the screen entirely.  |
 | -nograbmouse | Don't grab the mouse when running in windowed mode.  |
-| -nohires | Enables original 320x200 resolution for internal video buffer.  |
+| -nouncapped | Disables uncapped framerate.  |
+| -uncapped | Enables uncapped framerate.  |
 | -window | Run in a window.  |
 
 ## Networking options
@@ -61,6 +61,7 @@ version.
 | -avg | Austin Virtual Gaming: end levels after 20 minutes.  |
 | -connect &lt;address&gt; | Connect to a multiplayer server running on the given address.  |
 | -deathmatch | Start a deathmatch game.  |
+| -dedicated | Start a dedicated server, routing packets but not participating in the game itself.  |
 | -dm3 | Start a deathmatch 3.0 game.  Weapons stay in place and all items respawn after 30 seconds.  |
 | -dup &lt;n&gt; | Reduce the resolution of the game by a factor of n, reducing the amount of network bandwidth needed.  |
 | -extratics &lt;n&gt; | Send n extra tics in every packet as insurance against dropped packets.  |
@@ -89,7 +90,7 @@ version.
 | -dumptables &lt;wad&gt; | Allow writing generated lumps out as a WAD.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
-| -nodehlump | Avoid loading DEHACKED lumps embedded into WAD files.  |
+| -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
 | -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
