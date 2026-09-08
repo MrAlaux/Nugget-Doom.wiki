@@ -1,0 +1,1 @@
+### For help getting started, see the Woof! wiki's [**Getting Started**](https://github.com/fabiangreffrath/woof/wiki/Getting-Started) page.
