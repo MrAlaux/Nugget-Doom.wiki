@@ -1,1 +1,1 @@
-For gamepad help, see the Woof! wiki's [**Gamepad**](https://github.com/fabiangreffrath/woof/wiki/Gamepad) page.
+### For gamepad help, see the Woof! wiki's [**Gamepad**](https://github.com/fabiangreffrath/woof/wiki/Gamepad) page.
