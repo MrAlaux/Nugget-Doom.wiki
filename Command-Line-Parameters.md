@@ -86,21 +86,18 @@ version.
 
 | Parameter | Description |
 | - | - |
-| -bex &lt;files&gt; | Alias to -deh.  |
-| -bexout &lt;filename&gt; | Alias to -dehout.  |
 | -blockmap | Forces a (re-)building of the BLOCKMAP lumps for loaded maps.  |
 | -bsp | Forces rebuilding of nodes.  |
 | -deh &lt;files&gt; | Load the given dehacked/bex patch(es).  |
-| -dehout &lt;filename&gt; | Enables verbose dehacked parser logging.  |
-| -dumptranmap &lt;name&gt; | Dump tranmap lump.  |
+| -dumptranmap &lt;alpha&gt; &lt;name&gt; | Dump tranmap lump, given an alpha level (opacity percentage). Valid values are 0 through to 99.  |
 | -force_old_zdoom_nodes | Forces extended (non-GL) ZDoom nodes.  |
 | -noautoload | Disable auto-loading of .wad and .deh files.  |
 | -nocheats | Ignore cheats in dehacked files.  |
 | -nodeh | Avoid loading DEHACKED lumps embedded into WAD files.  |
-| -noextras | Disable auto-loading of extars.wad file.  |
 | -nomapinfo | Disable UMAPINFO loading.  |
 | -nooptions | Avoid loading OPTIONS lumps embedded into WAD files.  |
-| -tranmap | Forces a (re-)building of the translucency and color translation tables.  |
+| -reject_pad_with_ff | Pad the remaining REJECT table space with 0xff.  |
+| -tranmap | Forces the (re-)building of the translucency table.  |
 
 ## Demo options
 
@@ -116,7 +113,7 @@ version.
 | -recordfromto &lt;demo1&gt; &lt;demo2&gt; | Allows continuing &lt;demo1&gt; after it ends or when the user presses the join demo key, the result getting saved as &lt;demo2&gt;. Equivalent to -playdemo &lt;demo1&gt; -record &lt;demo2&gt;.  |
 | -shorttics | Play with low turning resolution to emulate demo recording.  |
 | -skipsec &lt;min:sec&gt; | Skip min:sec time during viewing of the demo. "-warp &lt;x&gt; -skipsec &lt;min:sec&gt;" will skip min:sec time on level x.  |
-| -strict | Sets compatibility and cosmetic settings according to DSDA rules.  |
+| -tas | Lifts strict mode restrictions according to DSDA rules.  |
 | -timedemo &lt;demo&gt; | Play back the demo named demo.lmp, determining the framerate of the screen.  |
 
 ## Compatibility
@@ -125,7 +122,7 @@ version.
 | - | - |
 | -cl &lt;version&gt; | Alias to -complevel.  |
 | -complevel &lt;version&gt; | Emulate a specific version of Doom/Boom/MBF. Valid values are "vanilla", "boom", "mbf", "mbf21".  |
-| -gameversion &lt;version&gt; | Emulate a specific version of Doom. Valid values are "1.9", "ultimate", "final", "chex". Implies -complevel vanilla.  |
+| -gameversion &lt;version&gt; | Emulate a specific version of Doom. Valid values are "1.9", "ultimate", "final", "final2", "chex". Requires -complevel vanilla.  |
 | -setmem &lt;version&gt; | Specify DOS version to emulate for NULL pointer dereference emulation.  Supported versions are: dos622, dos71, dosbox. The default is to emulate DOS 7.1 (Windows 98).  |
 | -spechit &lt;n&gt; | Use the specified magic value when emulating spechit overruns.  |
 | -statdump &lt;filename&gt; | Dump statistics information to the specified file on the levels that were played. The output from this option matches the output from statdump.exe (see ctrlapi.zip in the /idgames archive).  |
