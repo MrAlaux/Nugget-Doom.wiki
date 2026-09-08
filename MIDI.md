@@ -1,0 +1,1 @@
+### For information about MIDI support, see the Woof! wiki's [**MIDI**](https://github.com/fabiangreffrath/woof/wiki/MIDI) page.
